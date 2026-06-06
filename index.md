@@ -28,4 +28,4 @@ This Privacy Policy may be updated from time to time.
 
 For questions regarding this Privacy Policy:
 
-support@salesforcedev.in
+imran.salesforce.dev@gmail.com
